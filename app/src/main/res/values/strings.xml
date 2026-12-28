@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Noctrix</string>
+    <string name="accessibility_service_label">Noctrix Volume Shortcut</string>
+    <string name="accessibility_service_description">Detects Volume Up + Volume Down press to open Quick Capture popup anywhere on screen. 100% offline.</string>
+</resources>
